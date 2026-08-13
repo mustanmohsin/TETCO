@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TETCO product categories - explore lighting, cables, switchgear, cable management, and fans & pumps. Individual detailed landing pages for each product line.">
+    <title>Product Categories | TETCO - Electrical Equipment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Montserrat', sans-serif; font-weight: 700; }
+        .text-navy { color: #1A3152; }
+        .bg-navy { background-color: #1A3152; }
+        .text-orange { color: #D85820; }
+        .bg-orange { background-color: #D85820; }
+        .bg-silver { background-color: #EAECEF; }
+        .btn-primary { background-color: #D85820; color: white; padding: 12px 28px; border-radius: 6px; font-weight: 600; transition: all 0.3s ease; cursor: pointer; border: none; }
+        .btn-primary:hover { background-color: #b8441a; transform: translateY(-2px); }
+        .category-card { transition: all 0.3s ease; border: 2px solid transparent; }
+        .category-card:hover { border-color: #D85820; transform: translateY(-8px); box-shadow: 0 12px 24px rgba(216, 88, 32, 0.15); }
+        .nav-link { color: #1A3152; font-weight: 500; transition: color 0.3s ease; }
+        .nav-link:hover { color: #D85820; }
+    </style>
+</head>
+<body class="bg-white">
+
+    <div class="bg-navy text-white py-2 px-4 text-center text-sm">
+        <span class="mr-6"><i class="fas fa-map-marker-alt"></i> Dubai, UAE</span>
+        <span class="mr-6"><i class="fas fa-phone"></i> +971-4-2286679</span>
+        <span><i class="fas fa-envelope"></i> sales.tetco@gmail.com</span>
+    </div>
+
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex flex-col items-start gap-0">
+                <div class="text-3xl font-bold">
+                    <span class="text-orange">T</span><span class="text-navy">E</span><span class="text-orange">T</span><span class="text-navy">C</span><span class="text-orange">O</span>
+                </div>
+                <div class="text-xs text-gray-600">Electrical Equipment Trading L.L.C</div>
+            </div>
+
+            <nav class="hidden md:flex gap-8">
+                <a href="#lighting" class="nav-link">Lighting</a>
+                <a href="#cables" class="nav-link">Cables</a>
+                <a href="#switchgear" class="nav-link">Switchgear</a>
+                <a href="#management" class="nav-link">Cable Mgmt</a>
+                <a href="#fans" class="nav-link">Fans & Pumps</a>
+            </nav>
+
+            <button class="btn-primary hidden md:block">Request Quote</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-navy to-gray-900 text-white py-20 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <svg width="100%" height="100%" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Background pattern -->
+                <g stroke="white" stroke-width="1" fill="none">
+                    <path d="M 0 100 Q 150 80 300 100 T 600 100 T 900 100 T 1200 100" opacity="0.3"/>
+                    <path d="M 0 200 Q 150 180 300 200 T 600 200 T 900 200 T 1200 200" opacity="0.2"/>
+                    <path d="M 0 300 Q 150 280 300 300 T 600 300 T 900 300 T 1200 300" opacity="0.15"/>
+                </g>
+            </svg>
+        </div>
+        <div class="max-w-6xl mx-auto px-4 text-center relative z-10">
+            <h1 class="text-5xl font-bold mb-6">Explore Our Complete Product Range</h1>
+            <p class="text-xl mb-8 text-gray-200 max-w-3xl mx-auto">
+                From lighting solutions and industrial cables to advanced switchgear and climate control systems, TETCO provides comprehensive electrical equipment for every application across the UAE and GCC region.
+            </p>
+            <div class="flex gap-4 justify-center mb-12">
+                <button class="btn-primary px-8 py-3">
+                    <i class="fas fa-catalog mr-2"></i> Full Catalog
+                </button>
+                <button class="border-2 border-white text-white px-8 py-3 rounded font-bold hover:bg-white hover:text-navy">
+                    <i class="fas fa-phone mr-2"></i> +971-4-2286679
+                </button>
+            </div>
+            <!-- Product icons preview -->
+            <div class="flex justify-center gap-8 flex-wrap">
+                <div class="text-center">
+                    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="40" cy="30" r="18" fill="#FFD700" opacity="0.8"/>
+                        <circle cx="40" cy="30" r="18" fill="none" stroke="white" stroke-width="1.5"/>
+                        <text x="40" y="65" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Lighting</text>
+                    </svg>
+                </div>
+                <div class="text-center">
+                    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="20" y="15" width="40" height="50" rx="8" fill="#FF6B6B" opacity="0.8"/>
+                        <circle cx="30" cy="25" r="4" fill="#FFD700"/>
+                        <circle cx="50" cy="25" r="4" fill="#FFD700"/>
+                        <text x="40" y="65" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Cables</text>
+                    </svg>
+                </div>
+                <div class="text-center">
+                    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="22" y="18" width="36" height="44" fill="#555" stroke="white" stroke-width="2" rx="3"/>
+                        <rect x="28" y="25" width="24" height="30" fill="#444"/>
+                        <circle cx="35" cy="32" r="3" fill="#FF6B6B"/>
+                        <circle cx="45" cy="32" r="3" fill="#FF6B6B"/>
+                        <text x="40" y="65" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Switchgear</text>
+                    </svg>
+                </div>
+                <div class="text-center">
+                    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="20" y="25" width="40" height="25" fill="#888" stroke="white" stroke-width="1.5"/>
+                        <circle cx="30" cy="32" r="2" fill="white"/>
+                        <circle cx="40" cy="32" r="2" fill="white"/>
+                        <circle cx="50" cy="32" r="2" fill="white"/>
+                        <rect x="25" y="50" width="5" height="12" fill="#666"/>
+                        <rect x="50" y="50" width="5" height="12" fill="#666"/>
+                        <text x="40" y="68" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Management</text>
+                    </svg>
+                </div>
+                <div class="text-center">
+                    <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="40" cy="25" r="10" fill="#666" stroke="white" stroke-width="1.5"/>
+                        <ellipse cx="28" cy="40" rx="15" ry="8" fill="#FFB366" opacity="0.7"/>
+                        <ellipse cx="52" cy="40" rx="15" ry="8" fill="#FFB366" opacity="0.7"/>
+                        <ellipse cx="40" cy="45" rx="15" ry="8" fill="#FFB366" opacity="0.7"/>
+                        <text x="40" y="68" font-family="Arial" font-size="11" fill="white" text-anchor="middle">Fans & Pumps</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories Grid -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl text-navy font-bold text-center mb-16">Our Product Categories</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Lighting Solutions -->
+                <a href="TETCO-Lighting-Solutions.html" class="category-card bg-white rounded-lg p-8 shadow">
+                    <div class="text-6xl text-orange mb-6"><i class="fas fa-lightbulb"></i></div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Lighting Solutions</h3>
+                    <p class="text-gray-700 mb-6">
+                        Premium LED and industrial lighting systems including flood lights, downlights, panels, and specialized fixtures from Philips, OSRAM, and Tetlite.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>• LED Technology</li>
+                        <li>• Industrial Fixtures</li>
+                        <li>• Emergency Lighting</li>
+                    </div>
+                    <div class="inline-block text-orange font-bold text-sm">
+                        Explore <i class="fas fa-arrow-right ml-2"></i>
+                    </div>
+                </a>
+
+                <!-- Cables & Wiring -->
+                <a href="TETCO-Cables-Wiring.html" class="category-card bg-white rounded-lg p-8 shadow">
+                    <div class="text-6xl text-orange mb-6"><i class="fas fa-plug"></i></div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Cables & Wiring</h3>
+                    <p class="text-gray-700 mb-6">
+                        Industrial-grade power, control, and data cables engineered for UAE's demanding climate. Armoured, fire-rated, and specialized options available.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>• Power Cables</li>
+                        <li>• Control Systems</li>
+                        <li>• Armoured Protection</li>
+                    </div>
+                    <div class="inline-block text-orange font-bold text-sm">
+                        Explore <i class="fas fa-arrow-right ml-2"></i>
+                    </div>
+                </a>
+
+                <!-- Switchgear & Control -->
+                <a href="TETCO-Switchgear.html" class="category-card bg-white rounded-lg p-8 shadow">
+                    <div class="text-6xl text-orange mb-6"><i class="fas fa-microchip"></i></div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Switchgear & Control</h3>
+                    <p class="text-gray-700 mb-6">
+                        Intelligent protection and switching systems from ABB, Hager, and Schneider. MCBs, contactors, panels, and automation-ready equipment.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>• Protection Devices</li>
+                        <li>• Load Control</li>
+                        <li>• Distribution Panels</li>
+                    </div>
+                    <div class="inline-block text-orange font-bold text-sm">
+                        Explore <i class="fas fa-arrow-right ml-2"></i>
+                    </div>
+                </a>
+
+                <!-- Cable Management -->
+                <a href="TETCO-Cable-Management.html" class="category-card bg-white rounded-lg p-8 shadow">
+                    <div class="text-6xl text-orange mb-6"><i class="fas fa-layer-group"></i></div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Cable Management Systems</h3>
+                    <p class="text-gray-700 mb-6">
+                        Complete infrastructure for organized cable routing including conduits, trays, ladders, and junction boxes with weather-resistant construction.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>• Conduit Systems</li>
+                        <li>• Cable Trays</li>
+                        <li>• Enclosures & Hardware</li>
+                    </div>
+                    <div class="inline-block text-orange font-bold text-sm">
+                        Explore <i class="fas fa-arrow-right ml-2"></i>
+                    </div>
+                </a>
+
+                <!-- Fans & Pumps -->
+                <a href="TETCO-Fans-Pumps.html" class="category-card bg-white rounded-lg p-8 shadow">
+                    <div class="text-6xl text-orange mb-6"><i class="fas fa-fan"></i></div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Fans & Pumps</h3>
+                    <p class="text-gray-700 mb-6">
+                        Climate control and fluid transfer solutions from Mashita, Khaitan, and Lordex. Ceiling fans, exhaust systems, and industrial-grade pumps.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>• Ceiling Fans</li>
+                        <li>• Exhaust Systems</li>
+                        <li>• Water Pumps</li>
+                    </div>
+                    <div class="inline-block text-orange font-bold text-sm">
+                        Explore <i class="fas fa-arrow-right ml-2"></i>
+                    </div>
+                </a>
+
+                <!-- Safety & Accessories -->
+                <div class="category-card bg-white rounded-lg p-8 shadow">
+                    <div class="text-6xl text-orange mb-6"><i class="fas fa-shield-alt"></i></div>
+                    <h3 class="text-2xl font-bold text-navy mb-3">Safety & PPE</h3>
+                    <p class="text-gray-700 mb-6">
+                        Comprehensive safety equipment including helmets, harnesses, gloves, masks, and specialized tools ensuring worker protection across all projects.
+                    </p>
+                    <div class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>• Protective Gear</li>
+                        <li>• Safety Equipment</li>
+                        <li>• Tools & Accessories</li>
+                    </div>
+                    <div class="text-orange font-bold text-sm">
+                        Coming Soon
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Why TETCO Section -->
+    <section class="py-20 bg-silver">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl text-navy font-bold text-center mb-16">Why Choose TETCO for All Your Electrical Needs?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="text-5xl text-orange mb-4"><i class="fas fa-check-circle"></i></div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Quality Assured</h3>
+                    <p class="text-gray-700">ISO certified products from globally recognized manufacturers meeting international safety standards.</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-5xl text-orange mb-4"><i class="fas fa-users"></i></div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Expert Guidance</h3>
+                    <p class="text-gray-700">20+ years experience with trained specialists providing technical consultation and design support.</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-5xl text-orange mb-4"><i class="fas fa-truck-fast"></i></div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Fast Delivery</h3>
+                    <p class="text-gray-700">Large in-stock inventory with same-day and next-day delivery across Dubai, Abu Dhabi, and GCC region.</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="text-5xl text-orange mb-4"><i class="fas fa-dollar-sign"></i></div>
+                    <h3 class="text-xl font-bold text-navy mb-2">Competitive Pricing</h3>
+                    <p class="text-gray-700">Wholesale rates and volume discounts on all products combined with superior value and service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Brands -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-4xl text-navy font-bold text-center mb-4">Trusted Global Manufacturers</h2>
+            <p class="text-center text-gray-600 mb-16">We are authorized distributors for 100+ international brands</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-8 items-center justify-items-center">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-navy mb-2">Philips</div>
+                    <p class="text-xs text-gray-600">Lighting</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-navy mb-2">ABB</div>
+                    <p class="text-xs text-gray-600">Switchgear</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-navy mb-2">Ducab</div>
+                    <p class="text-xs text-gray-600">Cables</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-navy mb-2">Hager</div>
+                    <p class="text-xs text-gray-600">Control</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-navy mb-2">Decoduct</div>
+                    <p class="text-xs text-gray-600">Management</p>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-navy mb-2">Mashita</div>
+                    <p class="text-xs text-gray-600">Fans</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-orange to-red-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Need Help Selecting the Right Products?</h2>
+            <p class="text-xl mb-8">Our expert team is ready to provide detailed specifications, pricing, and recommendations for your project requirements.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <button class="bg-white text-orange px-8 py-4 rounded font-bold hover:bg-gray-100">
+                    <i class="fas fa-envelope mr-2"></i> sales.tetco@gmail.com
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 rounded font-bold hover:bg-white hover:text-orange">
+                    <i class="fas fa-phone mr-2"></i> +971-4-2286679
+                </button>
+                <button class="bg-white text-orange px-8 py-4 rounded font-bold hover:bg-gray-100">
+                    <i class="fas fa-whatsapp mr-2"></i> WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-6xl mx-auto px-4 mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-orange mb-4">TETCO</h3>
+                    <p class="text-gray-300">High-quality electrical components and solutions for industry professionals. Established 2004.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Product Categories</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="TETCO-Lighting-Solutions.html" class="hover:text-orange">Lighting Solutions</a></li>
+                        <li><a href="TETCO-Cables-Wiring.html" class="hover:text-orange">Cables & Wiring</a></li>
+                        <li><a href="TETCO-Switchgear.html" class="hover:text-orange">Switchgear & Control</a></li>
+                        <li><a href="TETCO-Cable-Management.html" class="hover:text-orange">Cable Management</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#" class="hover:text-orange">About Us</a></li>
+                        <li><a href="#" class="hover:text-orange">Our Brands</a></li>
+                        <li><a href="#" class="hover:text-orange">Projects</a></li>
+                        <li><a href="#" class="hover:text-orange">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-4">Contact Info</h4>
+                    <p class="text-gray-300 mb-2"><i class="fas fa-map-marker-alt mr-2 text-orange"></i> P.O. Box 96425, Dubai</p>
+                    <p class="text-gray-300 mb-2"><i class="fas fa-phone mr-2 text-orange"></i> +971-4-2286679</p>
+                    <p class="text-gray-300"><i class="fas fa-envelope mr-2 text-orange"></i> sales.tetco@gmail.com</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+            <p>&copy; 2024 TETCO - Electrical Equipment Trading L.L.C. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

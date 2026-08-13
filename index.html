@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="refresh" content="0; url=TETCO-Products-Hub.html">
+    <title>TETCO - Electrical Equipment Trading</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1A3152 0%, #2d5a7b 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            text-align: center;
+            max-width: 500px;
+        }
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+        .logo-text {
+            font-size: 24px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            line-height: 1.6;
+        }
+        a {
+            display: inline-block;
+            background: #D85820;
+            color: white;
+            padding: 14px 32px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        a:hover {
+            background: #b8441a;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(216, 88, 32, 0.3);
+        }
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,0.3);
+            border-radius: 50%;
+            border-top-color: #D85820;
+            animation: spin 0.8s linear infinite;
+            margin-right: 10px;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .loading {
+            font-size: 16px;
+            margin-top: 20px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TETCO</h1>
+        <div class="logo-text">Electrical Equipment Trading L.L.C</div>
+        
+        <p>Welcome to our product showcase</p>
+        
+        <div class="loading">
+            <span class="spinner"></span>
+            Redirecting to Products Hub...
+        </div>
+        
+        <p style="font-size: 14px; opacity: 0.7; margin-top: 40px;">
+            If you are not automatically redirected, 
+            <a href="TETCO-Products-Hub.html">click here</a>
+        </p>
+    </div>
+</body>
+</html>
